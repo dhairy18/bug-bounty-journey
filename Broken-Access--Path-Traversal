@@ -1,0 +1,15 @@
+# Broken Access Control-Path Traversal Vulnerabilities
+
+Today i learned about path traversal vulnerability type of broken access control , so broken access control means to access something beyond our limits .
+
+## path traversal-
+
+A website is nothing but  a folder on the server system or computer containing files and browser render these files as we request for it , therefore it is clear pact  that the server system 
+contains another folders other than web root folders,that might or might not be accessible or vulnerable , Path Traversal vulnerability is about finding or accessing that folders which are 
+not on webroot. 
+
+Tools used - burp suit
+
+in port swigger Lab: File path traversal, validation of file extension with null byte bypass
+→first i found that when i open new image i get image?filename=3.jpg (or any x.jpg) on url therefore there is image named folder or directory that contains image files and assuming the system 
+is in linux , in linux “..”  is used to move to previous or parent directory and therefore i accessed another folders by just going to parent directory (/) .
